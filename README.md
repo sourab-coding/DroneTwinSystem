@@ -2,6 +2,15 @@
 
 Drone Twin System is a web-based digital twin platform designed for managing, configuring, and simulating Unmanned Aerial Vehicles (UAVs). It provides a complete 3D viewer, map integration, and physics-based simulation capabilities for various drone configurations.
 
+## Easy Setup
+
+Copy and paste this single command into your terminal to clone the project and install all dependencies for both the client and server at once:
+
+```bash
+git clone https://github.com/sourab-coding/DroneTwinSystem.git && cd DroneTwinSystem && cd client && npm install && cd ../server && npm install
+```
+*(After this finishes, remember to add your Supabase keys to `client/.env` and start the server/client!)*
+
 ## Prerequisites
 
 Before running the project, you need to ensure you have the following installed on your machine:
