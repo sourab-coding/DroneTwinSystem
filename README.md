@@ -24,12 +24,15 @@ cd DroneTwinSystem
 
 ### 2. Install Client Dependencies
 
-The client uses React, Three.js, and Tailwind CSS.
+The client requires several dependencies, including React, Tailwind CSS, and 3D rendering libraries like Three.js. 
+Running `npm install` will automatically install everything you need, including `three`, `@react-three/fiber`, and `@react-three/drei`.
 
 ```bash
 cd client
 npm install
 ```
+
+*(Optional: If you are setting up from scratch and need to install the 3D elements manually, the command is: `npm install three @react-three/fiber @react-three/drei`)*
 
 ### 3. Install Server Dependencies
 
